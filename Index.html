@@ -225,8 +225,13 @@
             toast.classList.remove('translate-y-24', 'opacity-0');
             toast.classList.add('translate-y-0', 'opacity-100');
 
-            // NOTE: Replace with your actual APK file path (e.g., './Shridevi777.apk')
-            // window.location.href = 'Shridevi777.apk';
+            // Start the APK download directly from the file stored in the repository.
+            const apkLink = document.createElement('a');
+            apkLink.href = './Sridevi%20777.apk';
+            apkLink.download = 'Shridevi777.apk';
+            document.body.appendChild(apkLink);
+            apkLink.click();
+            apkLink.remove();
 
             setTimeout(() => {
                 btnText.textContent = originalText;
